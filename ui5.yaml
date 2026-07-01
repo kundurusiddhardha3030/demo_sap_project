@@ -8,7 +8,11 @@ server:
       afterMiddleware: compression
       configuration:
         backend:
-        - path: /sap
-          url: http://gens.sapvista.com:50000
-          destination: S4HANA
-
+          - path: /sap
+            url: http://gens.sapvista.com:50000
+            destination: S4HANA
+builder:
+  resources:
+    excludes:
+      - /test/**
+      - /localService/**
