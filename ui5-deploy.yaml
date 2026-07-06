@@ -17,8 +17,8 @@ builder:
           url: http://gens.sapvista.com:50000
           client: '200'
         app:
-          name: ZZ1_AUG_FIORI
-          description: my first fiori app in sap
+          name: ZFIORILIKEAPP
+          description: my first demo sap app
           package: $tmp
           transport: ''
         exclude:
